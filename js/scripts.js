@@ -570,38 +570,40 @@ function verificarAccesoExamen(event) {
 //------------------ Examen Modulo 3 ---------------------------------
 // Array de usuarios válidos (convertido a minúsculas)
 const arrayUsuarios = [
-    "abuenosaires@prodismo.com",
+    "abuenosaires@prodismo.com", //Ariel Espinoza
     "acarvalho@prodismo.com",
     "acordoba@prodismo.com",
     "acorvalan@prodismo.com",
-    "admpersonal@prodismo.com",
+    "admpersonal@prodismo.com", //Maria de los Angeles
     "afranco@prodismo.com",
+    "ndonato@prodismo.com",
+    "avaldez@prodismo.com",
     "amelonez@prodismo.com",
     "amiano@prodismo.com",
     "amontoya@prodismo.com",
-    "amorandini@prodismo.com",
+    
     "aolmos@prodismo.com",
-    "apedrosa@prodismo.com",
     "ariquelme@prodismo.com",
     "arodriguez@prodismo.com",
     "arosa@prodismo.com",
-    "asistente_compras@prodismo.com",
+    "asistente_compras@prodismo.com", //Lily
     "asubelza@prodismo.com",
-    "avalle@prodismo.com",
     "avanoli@prodismo.com",
     "avucovich@prodismo.com",
     "bozvacic@prodismo.com",
     "ccatala@prodismo.com",
+    
     "ccid@prodismo.com",
     "cjuncos@prodismo.com",
-    "comexterior@prodismo.com",
-    "contable@prodismo.com",
+    "comexterior@prodismo.com", //Maxi Vaz Sosa
+    "contable@prodismo.com", // Vanesa Grosso
     "croldan@prodismo.com",
     "cruiz@prodismo.com",
     "dcaviglia@prodismo.com",
     "dcontrera@prodismo.com",
     "ddiaz@prodismo.com",
     "dgonzalez@prodismo.com",
+    
     "dmoreno@prodismo.com",
     "dpedrosa@prodismo.com",
     "dpetrone@prodismo.com",
@@ -611,8 +613,10 @@ const arrayUsuarios = [
     "dvelez@prodismo.com",
     "dveravega@prodismo.com",
     "dzamudio@prodismo.com",
+    
     "ecordoba@prodismo.com",
     "edomig@prodismo.com",
+    "eferrari@prodismo.com",
     "ereyna@prodismo.com",
     "esaulo@prodismo.com",
     "esanfelice@prodismo.com",
@@ -620,6 +624,7 @@ const arrayUsuarios = [
     "farrese@prodismo.com",
     "fbernaola@prodismo.com",
     "fforllarine@prodismo.com",
+    
     "fgarcia@prodismo.com",
     "flehmann@prodismo.com",
     "fluciano@prodismo.com",
@@ -630,16 +635,18 @@ const arrayUsuarios = [
     "fsalazar@prodismo.com",
     "fsandoval@prodismo.com",
     "gcerda@prodismo.com",
+    
     "gcerutti@prodismo.com",
     "gcomba@prodismo.com",
     "galmonacid@prodismo.com",
-    "gestion@prodismo.com",
+    "gestion@prodismo.com", // Juan Rampa
     "ggoglio@prodismo.com",
     "gherrera@prodismo.com",
     "gmontalbetti@prodismo.com",
     "gnani@prodismo.com",
     "gsavino@prodismo.com",
     "hcorral@prodismo.com",
+    
     "hrivera@prodismo.com",
     "hflores@prodismo.com",
     "iarmua@prodismo.com",
@@ -650,6 +657,7 @@ const arrayUsuarios = [
     "jgilobert@prodismo.com",
     "jgrion@prodismo.com",
     "jherrera@prodismo.com",
+    
     "jmendoza@prodismo.com",
     "jperez@prodismo.com",
     "jrodriguez@prodismo.com",
@@ -660,37 +668,40 @@ const arrayUsuarios = [
     "lbianco@prodismo.com",
     "lcastagno@prodismo.com",
     "lceliz@prodismo.com",
+    
     "lfernandez@prodismo.com",
     "lgonzalez@prodismo.com",
     "lluduena@prodismo.com",
     "fmartino@prodismo.com",
     "lmartinez@prodismo.com",
     "lrodriguez@prodismo.com",
-    "logistica@prodismo.com",
-    "mantenimiento@prodismo.com",
+    "logistica@prodismo.com", // Willy Miranda
+    "mantenimiento@prodismo.com",  // Alejandro Fantoni
     "maragonez@prodismo.com",
     "marce@prodismo.com",
+    
     "martinapedrosa@prodismo.com",
     "mcasas@prodismo.com",
     "mbecerra@prodismo.com",
     "mbonugli@prodismo.com",
     "mcabello@prodismo.com",
-    "mecanizado@prodismo.com",
+    "mecanizado@prodismo.com", // Adach + Jorge Luis Pineda
     "mfioramonte@prodismo.com",
     "mferrero@prodismo.com",
     "mmiserere@prodismo.com",
     "mmoreno@prodismo.com",
+    
     "mnunez@prodismo.com",
     "mnavarro@prodismo.com",
     "morpianesi@prodismo.com",
     "mpapalini@prodismo.com",
-    "mrecchia@prodismo.com",
     "msosa@prodismo.com",
     "mvargas@prodismo.com",
     "mvega@prodismo.com",
     "mvivas@prodismo.com",
     "mzamudio@prodismo.com",
     "mwilchis@prodismo.com",
+    
     "naltamirano@prodismo.com",
     "nfuentes@prodismo.com",
     "nmontoya@prodismo.com",
@@ -699,27 +710,31 @@ const arrayUsuarios = [
     "oaguirre@prodismo.com",
     "panol@prodismo.com",
     "pnazzi@prodismo.com",
-    "procesos@prodismo.com",
-    "proveedores2@prodismo.com",
+    "procesos@prodismo.com", // Martín Arias
+    "proveedores@prodismo.com", //Nicolas Paez
+    
+    "proveedores2@prodismo.com", // Karina Rodriguez
     "rbarrea@prodismo.com",
     "rhuanca@prodismo.com",
     "rramirez@prodismo.com",
     "rmiers@prodismo.com",
-    "rrhh@prodismo.com",
+    "rrhh@prodismo.com", // Mariano Nieto
     "rvaudagna@prodismo.com",
     "saparicio@prodismo.com",
     "scandiani@prodismo.com",
     "sduchoud@prodismo.com",
+    
     "sgonzalez@prodismo.com",
     "sjafire@prodismo.com",
     "squiroga@prodismo.com",
     "ubrizzi@prodismo.com",
     "vbenhamubarey@prodismo.com",
     "vgauna@prodismo.com",
-    "ventas2@prodismo.com",
+    "ventas2@prodismo.com", // Dante Piccone
     "vmisano@prodismo.com",
     "vvillalba@prodismo.com",
     "xcaseres@prodismo.com",
+
 ].map(email => email.toLowerCase()).sort();
 
 //--------- Elementos comunes ambos examenes -----------
