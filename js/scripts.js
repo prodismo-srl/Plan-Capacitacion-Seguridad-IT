@@ -581,7 +581,7 @@ const arrayUsuarios = [
     "amelonez@prodismo.com",
     "amiano@prodismo.com",
     "amontoya@prodismo.com",
-    
+    "fpedrosa@prodsimo.com",
     "aolmos@prodismo.com",
     "ariquelme@prodismo.com",
     "arodriguez@prodismo.com",
