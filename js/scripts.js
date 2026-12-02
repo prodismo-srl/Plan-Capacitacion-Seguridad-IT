@@ -573,7 +573,6 @@ const arrayUsuarios = [
     "abuenosaires@prodismo.com", //Ariel Espinoza
     "acarvalho@prodismo.com",
     "acordoba@prodismo.com",
-    "acorvalan@prodismo.com",
     "admpersonal@prodismo.com", //Maria de los Angeles
     "afranco@prodismo.com",
     "ndonato@prodismo.com",
@@ -618,6 +617,7 @@ const arrayUsuarios = [
     "edomig@prodismo.com",
     "eferrari@prodismo.com",
     "ereyna@prodismo.com",
+    "emanzoni@prodismo.com",
     "esaulo@prodismo.com",
     "esanfelice@prodismo.com",
     "esola@prodismo.com",
@@ -677,7 +677,7 @@ const arrayUsuarios = [
     "lrodriguez@prodismo.com",
     "logistica@prodismo.com", // Willy Miranda
     "mantenimiento@prodismo.com",  // Alejandro Fantoni
-    "maragonez@prodismo.com",
+    
     "marce@prodismo.com",
     
     "martinapedrosa@prodismo.com",
